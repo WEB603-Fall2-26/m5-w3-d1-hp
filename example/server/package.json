@@ -1,0 +1,13 @@
+{
+  "name": "github-oauth-server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "5.1.0",
+    "dotenv": "16.6.1",
+    "cookie-parser": "1.4.7"
+  }
+}
